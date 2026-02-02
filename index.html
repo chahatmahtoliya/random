@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hdfc ergo Health</title>
+
+    <!-- Meta Pixel Code -->
+    <script>
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+            n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '894980219609789');
+        fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=894980219609789&ev=PageView&noscript=1" /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Material+Icons+Outlined&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#E31D25",
+                        "background-light": "#F0F7FF",
+                        "background-dark": "#0F172A",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "1.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+        html {
+            height: 100%;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+            background: #f5f5f5;
+            overflow-x: hidden;
+            height: 100%;
+        }
+
+        .hdf {
+            background-color: #e41e26;
+            color: #ffff;
+            width: fit-content
+        }
+
+        .bc47x9container_z8k2 {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            cursor: pointer;
+            position: relative;
+            background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3));
+        }
+
+        .bc47x9desktop_q7j4 {
+            width: 119%;
+            height: 704px;
+            display: block;
+            margin-left: 0px;
+            background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3));
+        }
+
+        .bc47x9mobile_n5h8 {
+            display: none;
+            width: 100%;
+            height: auto;
+            background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3));
+        }
+
+        @media (max-width: 768px) {
+            .bc47x9desktop_q7j4 {
+                display: none;
+            }
+
+            .bc47x9mobile_n5h8 {
+                display: block;
+            }
+        }
+
+        /* Popup Overlay */
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            padding: 16px;
+            box-sizing: border-box;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+
+        .popup-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #E6F3FF 0%, #FFFFFF 50%, #FFE9EC 100%);
+        }
+
+        .hero-image-mask {
+            mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
+        }
+    </style>
+</head>
+
+<body>
+    <div id="pageContent">
+        <div class="bc47x9container_z8k2" id="mainImage">
+            <div class="bc47x9wrapper_p3m5">
+                <img src="https://i.ibb.co/ynFm7dRr/hdfc-desktop.png" alt="Desktop View" class="bc47x9desktop_q7j4">
+                <img src="https://i.ibb.co/m5dNqhLP/hdfc-mobile.jpg" alt="Mobile View" class="bc47x9mobile_n5h8">
+            </div>
+        </div>
+    </div>
+
+    <!-- New Modern Popup -->
+    <div id="popupOverlay" class="popup-overlay">
+        <div class="max-w-2xl w-full bg-white rounded-[1.5rem] overflow-hidden shadow-2xl relative">
+            <div class="gradient-bg relative flex flex-col md:flex-row items-stretch">
+
+                <!-- Photo on Top for Mobile -->
+                <div class="md:hidden relative w-full h-[350px] overflow-hidden">
+                    <img alt="Happy smiling family" class="w-full h-full object-cover object-center"
+                        src="fam-new.png" />
+
+                </div>
+
+                <!-- Content Section -->
+                <div class="flex-1 p-5 md:p-8 z-10">
+                    <!-- Logo as img tag -->
+                    <div class="mb-4 md:mb-5">
+                        <img alt="HDFC Ergo Logo" class="h-6 md:h-8" src="hdfc-page-logo.svg" />
+                    </div>
+
+                    <h1
+                        class="text-xl md:text-2xl lg:text-3xl font-extrabold text-slate-900 leading-tight mb-2 md:mb-3 tracking-tight">
+                        Protect Your Family's Health
+                    </h1>
+                    <p class="text-sm md:text-base text-slate-600 mb-4 md:mb-5 leading-relaxed">
+                        HDFC ERGO health insurance protects your family
+                        <span class="text-primary font-bold"> from small treatments to big hospital bills.</span>
+                    </p>
+
+                    <ul class="space-y-1.5 md:space-y-2 mb-4 md:mb-5">
+                        <li class="flex items-center gap-2.5">
+                            <div
+                                class="bg-blue-500 rounded-full p-0.5 md:p-1 flex items-center justify-center flex-shrink-0">
+                                <span class="material-icons-outlined text-white text-xs md:text-sm">check</span>
+                            </div>
+                            <p class="text-slate-700 text-xs md:text-sm leading-snug">
+                                <span class="font-bold text-blue-600">4X</span> Health Coverage at <span
+                                    class="font-semibold">No Extra Cost*</span>
+                            </p>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <div
+                                class="bg-blue-500 rounded-full p-0.5 md:p-1 flex items-center justify-center flex-shrink-0">
+                                <span class="material-icons-outlined text-white text-xs md:text-sm">check</span>
+                            </div>
+                            <p class="text-slate-700 text-xs md:text-sm leading-snug">
+                                <span class="font-semibold">Cashless Treatment</span> at 15,000+ Hospitals
+                            </p>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <div
+                                class="bg-blue-500 rounded-full p-0.5 md:p-1 flex items-center justify-center flex-shrink-0">
+                                <span class="material-icons-outlined text-white text-xs md:text-sm">check</span>
+                            </div>
+                            <p class="text-slate-700 text-xs md:text-sm leading-snug">
+                                <span class="font-semibold">Free Preventive Health Check-ups</span>
+                            </p>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <div
+                                class="bg-blue-500 rounded-full p-0.5 md:p-1 flex items-center justify-center flex-shrink-0">
+                                <span class="material-icons-outlined text-white text-xs md:text-sm">check</span>
+                            </div>
+                            <p class="text-slate-700 text-xs md:text-sm leading-snug">
+                                Cover for <span class="font-semibold">Pre & Post Hospitalisation</span>
+                            </p>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <div
+                                class="bg-blue-500 rounded-full p-0.5 md:p-1 flex items-center justify-center flex-shrink-0">
+                                <span class="material-icons-outlined text-white text-xs md:text-sm">check</span>
+                            </div>
+                            <p class="text-slate-700 text-xs md:text-sm leading-snug">
+                                <span class="font-semibold">Lifelong Renewability & Tax Savings*</span>
+                            </p>
+                        </li>
+                    </ul>
+
+                    <a if="ctaBtn" href="https://reclame.gotrackier.com/click?campaign_id=259&pub_id=70"
+                        class="inline-block bg-primary hover:bg-red-700 text-white font-bold text-sm md:text-base px-6 md:px-8 py-3 md:py-4 rounded-xl shadow-[0_8px_20px_-5px_rgba(227,29,37,0.4)] transform transition-transform active:scale-95 uppercase tracking-wide text-center w-full md:w-auto">
+                        Get Quote
+                    </a>
+                </div>
+
+                <!-- Photo Section for Desktop (Right side) -->
+                <div class="hidden md:flex md:w-1/2 relative items-end justify-end overflow-hidden">
+                    <div class="absolute bottom-3 -left-8 z-20">
+
+                    </div>
+                    <img alt="Happy smiling family of four"
+                        class="w-full h-full object-cover object-center hero-image-mask" src="fam-new.png" />
+                </div>
+            </div>
+
+            <!-- Features Section -->
+            <div class="flex flex-col">
+                <div class="bg-white border-t border-slate-100 py-2 md:py-3 px-4 md:px-6">
+                    <div class="flex flex-wrap justify-around gap-2 md:gap-4 items-center">
+                        <div class="flex items-center gap-1.5 text-[10px] md:text-xs font-semibold text-slate-700">
+                            <span
+                                class="material-icons-outlined text-green-500 text-sm md:text-base">check_circle</span>
+                            Easy Claims
+                        </div>
+                        <div class="flex items-center gap-1.5 text-[10px] md:text-xs font-semibold text-slate-700">
+                            <span class="material-icons-outlined text-primary text-sm md:text-base">error_outline</span>
+                            No Cost EMI
+                        </div>
+                        <div class="flex items-center gap-1.5 text-[10px] md:text-xs font-semibold text-slate-700">
+                            <span
+                                class="material-icons-outlined text-green-500 text-sm md:text-base">check_circle</span>
+                            Quick Assistance
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer -->
+                <div class="bg-slate-50 border-t border-slate-200 py-1.5 md:py-2 px-4 md:px-6 text-center">
+                    <p class="text-[9px] md:text-[10px] text-slate-500 uppercase tracking-widest font-medium">
+                        *Section 80D benefit | T&C apply
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const popupOverlay = document.getElementById('popupOverlay');
+            const mainImage = document.getElementById('mainImage');
+
+            // Show popup after a short delay
+            setTimeout(function () {
+                popupOverlay.classList.add('active');
+            }, 100);
+
+            // Click on main image to redirect
+            mainImage.addEventListener('click', function () {
+                window.location.href = "https://reclame.gotrackier.com/click?campaign_id=259&pub_id=70";
+            });
+        });
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            var link = document.getElementById("ctaBtn");
+            if (!link) return;
+
+            link.addEventListener("click", function (e) {
+                e.preventDefault(); // stop instant redirect
+
+                // Fire Meta event
+                fbq('track', 'Leads');
+
+                // Redirect after pixel fires
+                var url = link.getAttribute("href");
+                setTimeout(function () {
+                    window.location.href = url;
+                }, 250);
+            });
+        });
+    </script>
+</body>
+
+</html>
